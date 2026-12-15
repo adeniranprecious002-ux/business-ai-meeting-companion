@@ -1,0 +1,6 @@
+.theia/
+my_env/
+__pycache__/
+*.pyc
+downloaded_audio.mp3
+.env
